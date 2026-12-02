@@ -1,0 +1,7 @@
+print( '"nexia" , " tico " , \'damas\' " ko\'rganlar qilar havas')
+print( " 5 ning 4-darajasi " ,5**4, " ga teng")
+print(" 5 ning 4- darajasini toping? " "\n", "5 ning 4- darajasi" , 5**4, " ga teng")
+print(" 22 ni 4 ga bo'lganda qancha qoldiq qoladi?" "\n","22 ni 4 ga bo'lganda qoldiq" , 22%4,"ga teng" )
+print(" tomonlari 125 ga teng bo'lgan kvadratning yuzi va perimetrini toping?" "\n", "tomonlari 125 ga teng bo'lgan kvadratning yuzi va primetri ",125**2, "va" ,125*2," ga teng")
+print(" diametri 12 ga teng bo'lgan doiraning yuzini toping?","\n","berilgan doiraning yuzi" ,12**2*3.14, " ga teng")
+print( " katetlari 6 va 7 ga teng bo'lgan to'gri burchakli uchburchakning gipotenuzasini toping.","\n","shu uchburchakning gipotunazisi",6**2+7**2," ga teng")
